@@ -264,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/MandiraNirankari/Leetcode-problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Database
+|  |
+| ------- |
+| [0511-game-play-analysis-i](https://github.com/MandiraNirankari/Leetcode-problems/tree/master/0511-game-play-analysis-i) |
 <!---LeetCode Topics End-->
